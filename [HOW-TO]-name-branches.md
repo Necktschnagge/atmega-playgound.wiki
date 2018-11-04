@@ -1,7 +1,7 @@
 
 ###  Names of branches should follow the following style:
 
-`<kind>-<description>[-<description>][-<version/etc>]`
+`<kind>-<description>[-<description>]*[-<version/etc>]`
 
 ### Main kinds of branches are:
 * _feature_ branches
